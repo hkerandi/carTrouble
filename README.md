@@ -3,8 +3,8 @@
 **A dashboard light came on. Is it serious, babe?**
 Car Trouble explains car warning lights and check-engine codes in plain, friendly language, starting with the one thing a stressed driver needs to know: *do I pull over now, or can it wait?*
  
-<!-- Add a screenshot: drag an image into this README on GitHub -->
-![Car Trouble home screen](asset/icons/home.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17475896-893c-4307-89e6-b3864f4dbe06" />
+
  
 ## What it does
  
