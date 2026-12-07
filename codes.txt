@@ -1,0 +1,38 @@
+# Common check-engine (OBD-II) codes for cars, SUVs, vans and light pickups.
+# One code per line: code|meaning|urgency|whatToDo
+# urgency is Immediately, Soon or JustSoYouKnow (any capitalisation).
+# Lines starting with # are comments. Don't use | inside the text.
+code|meaning|urgency|whatToDo
+P0011|Camshaft timing is more advanced than the engine wants (bank 1)|Soon|Often low or old oil, or a timing part. Check the oil level and get it checked soon.
+P0016|Crankshaft and camshaft sensors don't agree (bank 1)|Soon|Can point to a stretched timing chain or belt. Get it checked soon: timing problems can damage the engine.
+P0101|Mass air flow sensor reading is out of range|Soon|A dirty sensor or an air leak is common. The car may run rough or use more fuel. Get it checked soon.
+P0113|Intake air temperature sensor reading is too high|Soon|Usually a sensor or wiring fault. Get it checked when you can.
+P0128|Engine isn't warming up enough (often the thermostat)|Soon|Usually a thermostat stuck open. Heat and fuel economy suffer. Get it fixed soon.
+P0133|Oxygen sensor is responding slowly (bank 1 sensor 1)|Soon|An ageing oxygen sensor. Fuel economy can drop. Get it checked soon.
+P0135|Oxygen sensor heater fault (bank 1 sensor 1)|Soon|Usually the sensor needs replacing. Not urgent for safety, but get it fixed soon.
+P0141|Oxygen sensor heater fault (bank 1 sensor 2)|Soon|Usually the sensor after the catalytic converter needs replacing. Get it fixed soon.
+P0171|Engine is running too lean: too much air or too little fuel (bank 1)|Soon|Often a vacuum leak, dirty air flow sensor or weak fuel pump. Get it checked soon.
+P0172|Engine is running too rich: too much fuel (bank 1)|Soon|Can be a leaking injector or a sensor fault. Get it checked soon to protect the catalytic converter.
+P0174|Engine is running too lean: too much air or too little fuel (bank 2)|Soon|Often a vacuum leak or fuel supply problem. Get it checked soon.
+P0300|Random or multiple cylinder misfires detected|Soon|The engine is misfiring. If the check engine light is flashing, slow down and get it checked right away. Common causes are spark plugs and ignition coils.
+P0301|Cylinder 1 misfire detected|Soon|Often a spark plug, ignition coil or injector on cylinder 1. If the light is flashing, get it checked right away.
+P0302|Cylinder 2 misfire detected|Soon|Often a spark plug, ignition coil or injector on cylinder 2. If the light is flashing, get it checked right away.
+P0303|Cylinder 3 misfire detected|Soon|Often a spark plug, ignition coil or injector on cylinder 3. If the light is flashing, get it checked right away.
+P0304|Cylinder 4 misfire detected|Soon|Often a spark plug, ignition coil or injector on cylinder 4. If the light is flashing, get it checked right away.
+P0325|Knock sensor circuit fault (bank 1)|Soon|Usually the sensor or its wiring. The engine may lose some power. Get it checked soon.
+P0335|Crankshaft position sensor circuit fault|Soon|The car may stall or not start. Get it checked soon and avoid long trips until it's fixed.
+P0340|Camshaft position sensor circuit fault (bank 1)|Soon|The car may run rough or be hard to start. Get it checked soon.
+P0401|Exhaust gas recirculation (EGR) flow is too low|Soon|Often a clogged EGR valve or passage. Get it checked soon.
+P0420|Catalytic converter isn't working efficiently (bank 1)|Soon|The catalytic converter may be wearing out, or an oxygen sensor is faulty. Get it checked: you may fail an emissions test.
+P0430|Catalytic converter isn't working efficiently (bank 2)|Soon|The catalytic converter may be wearing out, or an oxygen sensor is faulty. Get it checked.
+P0440|Fuel vapour (EVAP) system fault|JustSoYouKnow|An emissions fault, not a safety one. Check your fuel cap is tight, then get it checked when convenient.
+P0442|Small leak in the fuel vapour (EVAP) system|JustSoYouKnow|Often a loose or worn fuel cap. Tighten it until it clicks. If the code comes back, get it checked.
+P0455|Large leak in the fuel vapour (EVAP) system|JustSoYouKnow|Very often the fuel cap is missing or loose. Check it first, then get it checked if the code returns.
+P0456|Very small leak in the fuel vapour (EVAP) system|JustSoYouKnow|Often the fuel cap seal. Tighten or replace the cap. Not urgent.
+P0500|Vehicle speed sensor fault|Soon|Your speedometer, ABS or gear changes may act strangely. Get it checked soon.
+P0505|Idle control system fault|Soon|The engine may idle too high, too low or stall. Get it checked soon.
+P0562|System voltage is low|Soon|Your battery or charging system may be failing. Get the battery and alternator tested soon.
+P0606|Engine computer (control module) processor fault|Soon|An internal fault in the engine computer. Get it checked by a mechanic soon.
+P0700|Transmission control system fault|Soon|The transmission computer found a problem. Gear changes may feel off. Get it checked soon.
+P0715|Transmission input speed sensor fault|Soon|Gear changes may be harsh or wrong. Get it checked soon.
+P0740|Torque converter clutch circuit fault|Soon|An automatic transmission fault. Fuel economy and shifting can suffer. Get it checked soon.

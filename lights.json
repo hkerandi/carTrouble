@@ -1,0 +1,129 @@
+[
+    {
+        "id": "oil_pressure",
+        "name": "Oil Pressure",
+        "urgency": "Immediately",
+        "iconPath": "assets/icons/oil.png",
+        "meaning": "Your engine isn't getting enough oil pressure. Driving like this can damage the engine within minutes.",
+        "whatToDo": "Pull over safely and turn off the engine. After a few minutes, on level ground, check the oil level and top up if it's low. If the light stays on, or the oil level was fine, don't drive: call for a tow.",
+        "baddieTip": ""
+    },
+    {
+        "id": "engine_temp",
+        "name": "Engine Temperature",
+        "urgency": "Immediately",
+        "iconPath": "assets/icons/temperature.png",
+        "meaning": "Your engine is overheating.",
+        "whatToDo": "Pull over safely and turn off the engine. Never open the coolant or radiator cap while the engine is hot: the coolant can burn you. Once it has cooled down, check the coolant level. If it overheats again, don't drive: get it to a mechanic.",
+        "baddieTip": ""
+    },
+    {
+        "id": "battery",
+        "name": "Battery / Charging",
+        "urgency": "Immediately",
+        "iconPath": "assets/icons/battery.png",
+        "meaning": "Your car isn't charging the battery, often because of the alternator or its belt. The car is running on battery power alone and may stop soon.",
+        "whatToDo": "Turn off anything you don't need (AC, radio, heated seats) and drive straight to a safe place or a mechanic. Try not to switch the engine off until you get there, because it may not restart.",
+        "baddieTip": ""
+    },
+    {
+        "id": "brake_fluid",
+        "name": "Brake System",
+        "urgency": "Immediately",
+        "iconPath": "assets/icons/brake_fluid.png",
+        "meaning": "Either your parking brake is on, or there's a problem with the brake system, such as low brake fluid.",
+        "whatToDo": "First make sure the parking brake is fully released. If the light stays on, stop somewhere safe. If the brake pedal feels soft or sinks, don't drive: call for a tow. Low brake fluid can mean a leak, so have a mechanic check it rather than just topping up.",
+        "baddieTip": ""
+    },
+   
+    {
+        "id": "check_engine",
+        "name": "Check Engine",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/check_engine.png",
+        "meaning": "The car has detected a problem with the engine or emissions system. If the light is flashing, the engine is misfiring, which is serious.",
+        "whatToDo": "If it's steady: check your fuel cap is tight (a loose cap is a common cause) and get the car checked soon. If it's flashing: slow down, avoid hard acceleration and get it checked right away, because a misfire can damage the engine and exhaust.",
+        "baddieTip": ""
+    },
+    {
+        "id": "airbag",
+        "name": "Airbag",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/airbag.png",
+        "meaning": "There's a fault in the airbag system. Your airbags may not deploy in a crash.",
+        "whatToDo": "The car is still drivable, but get the airbag system checked by a mechanic as soon as you can.",
+        "baddieTip": ""
+    },
+    {
+        "id": "abs",
+        "name": "ABS",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/abs.png",
+        "meaning": "Your anti-lock braking system is off. Your normal brakes still work, but the wheels can lock under hard braking.",
+        "whatToDo": "Drive carefully, leave extra stopping distance and get it checked soon. If the ABS light comes on together with the red brake light, stop safely and call for help.",
+        "baddieTip": ""
+    },
+    {
+        "id": "brake_pad",
+        "name": "Brake Pad Wear",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/brake_pad.png",
+        "meaning": "Your brake pads are worn and need replacing soon.",
+        "whatToDo": "Book a brake check soon. If you hear grinding when you brake, go right away: the pads may be worn through.",
+        "baddieTip": ""
+    },
+    {
+        "id": "tyre_pressure",
+        "name": "Tyre Pressure",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/tyre_pressure.png",
+        "meaning": "One or more of your tyres is low on air. It often comes on when the weather gets cold.",
+        "whatToDo": "Check all four tyres and add air at a gas station. The right pressure is on the sticker inside the driver's door, not the number on the tyre. If a tyre looks flat or keeps losing air, stop and change it or call for help.",
+        "baddieTip": ""
+    },
+    {
+        "id": "tire_wear",
+        "name": "Tyre Wear",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/tire_wear.png",
+        "meaning": "Your tyres are worn and may need replacing soon.",
+        "whatToDo": "Check the tread depth. Try the penny test: put a penny head-first into the tread, and if you can see all of Lincoln's head, it's time for new tyres.",
+        "baddieTip": ""
+    },
+    {
+        "id": "traction_control",
+        "name": "Traction Control",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/traction_control.png",
+        "meaning": "If it's flashing, the system is working to stop your wheels from slipping (normal on wet or icy roads). If it stays on, the system is switched off or has a fault.",
+        "whatToDo": "If it's flashing: ease off the accelerator and drive gently. If it stays on: check you haven't switched it off with its button, drive carefully in wet or icy weather and get it checked soon.",
+        "baddieTip": ""
+    },
+    {
+        "id": "power_steering",
+        "name": "Power Steering",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/power_steering.png",
+        "meaning": "There's a problem with the power steering. You can still steer, but it may feel much heavier.",
+        "whatToDo": "Drive carefully and slowly to a mechanic. If the steering becomes very hard to turn, stop somewhere safe and call for help.",
+        "baddieTip": ""
+    },
+    {
+        "id": "glow_plug",
+        "name": "Glow Plug (diesel)",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/glow_plug.png",
+        "meaning": "Diesel cars only. When you start the car, this light is normal: the engine is warming up. If it flashes or stays on while driving, there's a fault.",
+        "whatToDo": "When starting, wait for the light to go out, then start the engine. If it flashes or stays on while you drive, get it checked soon.",
+        "baddieTip": ""
+    },
+    {
+        "id": "low_fuel",
+        "name": "Low Fuel",
+        "urgency": "Soon",
+        "iconPath": "assets/icons/low_fuel.png",
+        "meaning": "You're running low on fuel.",
+        "whatToDo": "Fill up at the next gas station.",
+        "baddieTip": ""
+    }
+]
