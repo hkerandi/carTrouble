@@ -1,6 +1,6 @@
 # Car Trouble? A Baddie's Guide to Car Troubles 💅🚗
  
-**A dashboard light came on. Is it serious, babe?**
+**A dashboard light came on. Is it serious,**
 Car Trouble explains car warning lights and check-engine codes in plain, friendly language, starting with the one thing a stressed driver needs to know: *do I pull over now, or can it wait?*
  
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17475896-893c-4307-89e6-b3864f4dbe06" />
