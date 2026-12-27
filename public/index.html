@@ -1,18 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A Baddie's Guide to Car Troubles</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baddies Don’t Get Car Trouble</title>
+<meta name="description" content="A light came on, or your car gave you a code. Find out what it means, how urgent it is and what to do.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="stylesheet" href="road/road.css">
 </head>
-<body>
-  <main class="phone">
-    <div id="app"></div>
-  </main>
-  <script src="app.js"></script>
+<body data-urgency="immediately">
+<div class="road" aria-hidden="true">
+  <div class="car far"><i></i><i></i></div>
+  <div class="car near"><i></i><i></i></div>
+</div>
+<main>
+  <div class="ask">
+    <h1>Baddies Don’t Get Car&nbsp;Trouble</h1>
+    <p id="which">Which light came on?</p>
+    <div class="lights" id="lights" role="group" aria-labelledby="which"></div>
+    <form id="form">
+      <label for="code">Or did it give you a code?</label>
+      <span><input id="code" name="code" placeholder="P0300" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false"><button>Print</button></span>
+    </form>
+  </div>
+  <div class="tray" id="tray"><article class="receipt" id="receipt" aria-live="polite"></article></div>
+</main>
+<script src="road/car-data.js"></script>
+<script src="road/receipt.js"></script>
 </body>
 </html>

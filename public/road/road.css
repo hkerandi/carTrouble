@@ -1,0 +1,82 @@
+@font-face { font-family: "Antonio"; src: url(antonio.woff2) format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Archivo Narrow"; src: url(narrow.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url(serif.woff2) format("woff2"); font-display: swap; }
+:root { --cream: #f3ede2; --ink: #201d1f; --now: 255, 46, 30; --soon: 255, 160, 40; }
+* { box-sizing: border-box; }
+html { background: #070707; overflow-x: clip; }
+body { margin: 0; color: var(--cream); font: 400 1.5rem/1.3 "Instrument Serif", Georgia, serif; overflow-x: clip; }
+h1, h2, h3, p { margin: 0; }
+:focus-visible { outline: 3px solid var(--cream); outline-offset: 5px; }
+
+/* The road. It stays put; the page moves over it. */
+.road { position: fixed; inset: 0; z-index: -1; isolation: isolate; overflow: hidden; background: #070707 url(road.avif) left bottom / cover; }
+/* Somebody else's tail lights. They brake when the answer is Now. */
+.road::after { content: ""; position: absolute; inset: 0; background: radial-gradient(58% 46% at 56% -4%, rgba(255, 30, 16, .62), rgba(190, 14, 8, .26) 48%, #0000 76%); mix-blend-mode: color-dodge; opacity: .55; transition: opacity .7s ease; }
+[data-urgency="immediately"] .road::after { opacity: 1; }
+.car { position: absolute; display: flex; justify-content: space-between; opacity: .6; transition: opacity .7s ease; }
+.car i { width: 34%; height: 100%; background: #ff4a38; transform: skewX(-14deg); box-shadow: 0 0 .5em .1em #ff2413, 0 0 1.8em .5em #ff1a0a99, 0 0 5em 1.4em #ff1a0a4d; filter: blur(.09em); }
+.car i:last-child { transform: skewX(14deg); }
+.near { left: 53%; top: 7.4%; width: 92px; height: 7px; font-size: 13px; }
+.far { left: 60.5%; top: 2.6%; width: 38px; height: 3px; font-size: 6px; }
+[data-urgency="immediately"] .car { opacity: 1; }
+
+main { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, 416px); gap: 5vw; padding: 80px 60px 60px; align-items: start; max-width: 1560px; margin: auto; }
+.ask { display: grid; gap: 1.3rem; justify-items: start; text-shadow: 0 0 10px #000, 0 0 3px #000; }
+h1 { font: 300 clamp(3.2rem, 5.6vw, 5.4rem)/1.08 "Antonio", "Arial Narrow", sans-serif; letter-spacing: -.015em; max-width: 9.2em; text-wrap: balance; }
+#which { font-size: 1.7rem; }
+
+/* Road paint until you press it, then it lights the stones around it */
+.lights { display: grid; grid-template-columns: repeat(7, minmax(0, 76px)); gap: .5rem .9rem; width: 100%; margin-left: -8px; }
+.lights button { position: relative; aspect-ratio: 1; min-width: 44px; padding: 8px; border: 0; background: none; cursor: pointer; }
+.lights img { display: block; width: 100%; height: 100%; object-fit: contain; transition: opacity .25s ease; }
+.lights .off { opacity: .94; }
+.lights button:hover .off { opacity: 1; }
+.lights .on { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); opacity: 0; }
+.lights [aria-pressed="true"] .on { opacity: 1; filter: drop-shadow(0 0 5px rgba(var(--c), .9)) drop-shadow(0 0 16px rgba(var(--c), .6)); }
+.lights [aria-pressed="true"] .off { opacity: 0; }
+.lights button { --c: var(--soon); } .lights .immediately { --c: var(--now); }
+.lights button::before { content: ""; position: absolute; inset: -85%; pointer-events: none; background: radial-gradient(closest-side, rgba(var(--c), .42), rgba(var(--c), .14) 45%, #0000); opacity: 0; transition: opacity .3s ease; }
+.lights [aria-pressed="true"]::before { opacity: 1; }
+
+form { display: grid; gap: .2rem; margin-top: .6rem; }
+form span { display: flex; gap: 1.3rem; align-items: baseline; }
+input { width: 5.6ch; font: 300 2.8rem/1.3 "Antonio", sans-serif; color: inherit; background: none; border: 0; border-bottom: 3px solid var(--cream); border-radius: 0; padding: 0 .08em; text-transform: uppercase; text-shadow: inherit; }
+input::placeholder { color: #f3ede28c; opacity: 1; }
+form button { font: inherit; color: inherit; text-shadow: inherit; background: none; border: 0; padding: .4rem 0; min-height: 44px; min-width: 44px; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+
+/* The receipt, lying on the road */
+.tray { scroll-margin-top: 24px; filter: drop-shadow(0 2px 2px #000) drop-shadow(-6px -9px 14px #000000b3); }
+.receipt { position: relative; padding: 2.3rem 1.75rem 2.4rem; color: var(--ink); transform: rotate(1.1deg); font: 500 1.14rem/1.4 "Archivo Narrow", "Arial Narrow", sans-serif;
+  background: linear-gradient(#cfc8ba 0, #0000 34%) , url(paper.webp) center / 760px #f4f0e8; background-blend-mode: multiply;
+  --z: 8px; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 51% repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / 16px 51% repeat-x; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 51% repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / 16px 51% repeat-x; }
+.receipt h2 { font: 300 2.3rem/1.2 "Antonio", sans-serif; text-align: center; padding-bottom: .7rem; }
+.receipt h3 { font: inherit; font-weight: 700; margin-top: .8rem; }
+.receipt hr { border: 0; border-top: 2px dashed #201d1f8c; margin: .85rem 0; }
+.row { display: flex; justify-content: space-between; gap: 1rem; }
+.row span:last-child { text-align: right; }
+.big { font-size: 1.6rem; font-weight: 700; padding-top: .2rem; }
+.big.immediately { color: #a3200f; } .big.soon { color: #7d4a00; }
+.safe { font-weight: 700; padding-bottom: .4rem; }
+.tip { font: 400 1.55rem/1.2 "Instrument Serif", serif; padding: .2rem 0 .6rem; }
+.small { font-size: 1rem; color: #4a464b; }
+
+@media (max-width: 860px) {
+  .road { background-image: url(road-tall.avif); background-position: center bottom; }
+  .near { left: 58%; top: 4.2%; width: 74px; height: 6px; font-size: 10px; } .far { left: 80%; top: 1.7%; width: 32px; }
+  .road::after { background: radial-gradient(95% 34% at 68% -2%, rgba(255, 30, 16, .62), rgba(190, 14, 8, .26) 48%, #0000 76%); }
+  main { grid-template-columns: 1fr; align-content: start; gap: 3rem; padding: 6rem 1.3rem 4rem; }
+  .lights { gap: .3rem .2rem; margin-left: 0; } .lights button { padding: 5px; } .lights .on { inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); }
+  .tray { width: 100%; max-width: 416px; margin: auto; } .receipt { padding-inline: 1.4rem; }
+}
+@media (max-width: 380px) { .lights button { min-width: 0; min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.ask {
+  background: rgba(0, 0, 0, .55);
+  padding: 1.6rem;
+  margin: -1.6rem;
+}
+
+@media (max-width: 860px) {
+  .ask { padding: 1rem; margin: -1rem; }
+}

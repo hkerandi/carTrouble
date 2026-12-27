@@ -14,21 +14,16 @@ type
     whatToDo: string
     baddieTip: string
 
-  Receipt = object            # one saved moment: which light, and when
-    lightId: string
-    time: string
-
   Screen = enum
     Home, Guide, Result, Receipts
 
 const
-  W = 400'i32                 # window width
-  H = 850'i32                 # window height
-  ReceiptsFile = "receipts.json"
-  TitleFontPath = "assets/fonts/title.ttf"   # the brush font, e.g. Permanent Marker
-  BodyFontPath = "assets/fonts/body.ttf"     # the clean font, e.g. Montserrat
-  CardSpacing = 2.5'f32       # letter spacing for the CAPITALS on the cards
-  Accent = Color(r: 255, g: 105, b: 180, a: 255)   # the signature baddie pink
+  W = 400'i32                 
+  H = 850'i32                 
+  TitleFontPath = "assets/fonts/title.ttf"  
+  BodyFontPath = "assets/fonts/body.ttf"     
+  CardSpacing = 2.5'f32       
+  Accent = Color(r: 1, g: 121, b: 111, a: 255)   
 
 const urgencyColour: array[Urgency, Color] = [
   Immediately: Red,
