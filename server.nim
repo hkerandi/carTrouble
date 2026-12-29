@@ -26,12 +26,12 @@ proc requestHandler(req:Request) {.async, gcsafe.} =
       if parts[0] == typed.toUpperAscii():
         answer = %*{"found": true, "code": parts[0], "meaning": parts[1],
                     "urgency": parts[2], "whatToDo": parts[3]}
-        await req.respond(Http200, $answer, newHttpHeaders([("Content-Type", "application/json")]))
-
-
-  else:
+        break
+    await req.respond(Http200, $answer, newHttpHeaders([("Content-Type", "application/json")]))
+    
+    else:
     let file =  if path == "/": "public/index.html" else: "public" & path
-    if fileExists(file):
+    if ".." notin path and fileExists(file):
       await req.respond(Http200, readFile(file))
     else:
       await req.respond(Http404, "Not Found")
